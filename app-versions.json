@@ -1,0 +1,22 @@
+{
+  "org.cakk.gtatransitapp": {
+    "latestVersionCode": 104,
+    "latestVersionName": "4.0.0",
+    "whatsNew": []
+  },
+  "org.cakk.calendarnotesapp": {
+    "latestVersionCode": 32,
+    "latestVersionName": "1.0.10",
+    "whatsNew": []
+  },
+  "org.cakk.myfoodscanner": {
+    "latestVersionCode": 19,
+    "latestVersionName": "1.0.10",
+    "whatsNew": []
+  },
+  "org.cakk.canadaxcalculator": {
+    "latestVersionCode": 15,
+    "latestVersionName": "2.0.4",
+    "whatsNew": []
+  }
+}
