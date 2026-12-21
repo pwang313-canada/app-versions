@@ -1,8 +1,12 @@
 {
   "org.cakk.gtatransitapp": {
-    "latestVersionCode": 104,
-    "latestVersionName": "4.0.0",
-    "whatsNew": []
+    "latestVersionCode": 106,
+    "latestVersionName": "4.0.2",
+    "whatsNew": [
+      "Trip Planner tab in the bottom menu",
+      "Bus route chips in quick selection",
+      "One free favorite, change it any time"
+    ]
   },
   "org.cakk.calendarnotesapp": {
     "latestVersionCode": 32,
