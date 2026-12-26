@@ -18,5 +18,10 @@
     "latestVersionCode": 15,
     "latestVersionName": "2.0.4",
     "whatsNew": []
+  },
+  "org.cakk.canadagardenercalendar": {
+    "latestVersionCode": 7,
+    "latestVersionName": "1.0.4",
+    "whatsNew": ["Real plant photos in the guide", "Performance improvements"]
   }
 }
