@@ -15,7 +15,7 @@
     "whatsNew": []
   },
   "org.cakk.canadaxcalculator": {
-    "latestVersionCode": 11,
+    "latestVersionCode": 18,
     "latestVersionName": "2.0.7",
     "whatsNew": ["Single Parent eligible dependant credit (line 30400)", "Age Amount for seniors 65+ (line 30100)", "Step-by-step breakdown in results", "Bug fixes and accuracy improvements"]
   },
