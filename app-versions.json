@@ -7,7 +7,12 @@
   "org.cakk.calendarnotesapp": {
     "latestVersionCode": 32,
     "latestVersionName": "1.0.10",
-    "whatsNew": []
+    "whatsNew": [
+      "Pro is now a one-time purchase — unlock forever for $5.99, no subscription"
+      "Pro includes large photo/video backup zip, email backup, date-range backup, and no ads"
+      "Fixed importing large backup zip files (no more out-of-memory error)"
+      "Bug fixes and performance improvements"
+    ]
   },
   "org.cakk.myfoodscanner": {
     "latestVersionCode": 19,
